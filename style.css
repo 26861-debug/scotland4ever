@@ -51,9 +51,13 @@ width: 80%;
 }
 
 .card {
+<<<<<<< HEAD
 
-    background-color: rgb(rgb(61, 51, 190));
+    background-color: (rgb(61, 51, 190));
 
+=======
+    background-color: rgb(61, 51, 190);
+>>>>>>> dfc5eb1d65e429a7baecad4728f64140816ea0e2
 }
 .card-text { 
     text-align: center;
